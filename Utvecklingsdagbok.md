@@ -1,3 +1,16 @@
+#### 11/10 - 2018
+vad gick bra?
+   Vi skapade flera sidor och fixade länkar.
+
+vad hade vi för problem?
+   Att fixa länkar och centrera saker.
+
+vad ska vi göra nästa gång?
+   Göra klart våra sidor. 
+
+
+
+
 #### 04/10 - 2018
 vad gick bra?
    Jag skapade en första sida.
