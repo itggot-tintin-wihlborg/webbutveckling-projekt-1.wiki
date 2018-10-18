@@ -1,3 +1,13 @@
+#### 18/10 -2018
+Vad gick bra?
+   Vi lyckades få in bilder och text i character cards. 
+
+Vad hade vi för problem?
+   Centrera saker. Flex. Storlek på bilder. Få saker som vi vill ha dom. 
+
+Vad ska vi göra nästa gång?
+   må bra. 
+
 #### 11/10 - 2018
 vad gick bra?
    Vi skapade flera sidor och fixade länkar.
